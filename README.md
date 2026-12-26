@@ -50,6 +50,10 @@ Monitor **Churn Rate and Churned MRR together** so retention decisions account f
 
 ![Revenue Analysis](images/revenue-analysis.png)
 
+## Limitations & Next Validation
+
+The churn differences are observational associations, not proof that AutoPay or contract length causes lower churn. Before scaling an intervention, compare churn by AutoPay status within contract type and tenure groups, check subgroup sample sizes, and use a controlled pilot to measure incremental retention and retained MRR net of incentive costs.
+
 ## How I Built It
 
 - **Power Query:** Cleaned and standardized customer, subscription, support ticket, and plan data; appended subscription files and merged related datasets.
